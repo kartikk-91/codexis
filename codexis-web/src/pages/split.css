@@ -1,0 +1,23 @@
+/* Gutter (the draggable divider) */
+.gutter {
+  background-color: #1f1f1f;
+  background-repeat: no-repeat;
+  background-position: 50%;
+  transition: background-color 0.2s ease;
+}
+
+.gutter.gutter-horizontal {
+  cursor: col-resize;
+  width: 6px;
+}
+
+.gutter.gutter-vertical {
+  cursor: row-resize;
+  height: 6px;
+}
+
+/* Hover effect for better UX */
+.gutter:hover {
+  background-color: #2563eb; /* blue glow */
+  box-shadow: 0 0 6px #2563eb;
+}

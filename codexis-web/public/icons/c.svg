@@ -1,0 +1,21 @@
+<svg width="800px" height="800px" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <!-- Hollow Hexagon -->
+  <polygon 
+    points="16,2 28,9 28,23 16,30 4,23 4,9" 
+    stroke="#e1e0e0" 
+    stroke-width="2" 
+    fill="none"
+  />
+  
+  <!-- C Text -->
+  <text 
+    x="9" 
+    y="22" 
+    font-family="sans-serif" 
+    font-size="16" 
+    font-weight="bold" 
+    fill="#e1e0e0"
+  >
+    C
+  </text>
+</svg>
